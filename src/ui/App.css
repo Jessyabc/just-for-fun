@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0a0a12;
+  color: #e0e8ff;
+  overflow: hidden;
+}
+
+#root {
+  position: absolute;
+  inset: 0;
+}
+
+.topbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 48px;
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  background: rgba(10, 10, 24, 0.9);
+  border-bottom: 1px solid rgba(160, 176, 255, 0.15);
+  z-index: 100;
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 15px;
+  color: #a0b0ff;
+}
+
+.search-input {
+  width: 200px;
+  padding: 6px 10px;
+  border: 1px solid rgba(160, 176, 255, 0.3);
+  border-radius: 6px;
+  background: rgba(20, 22, 40, 0.8);
+  color: #e0e8ff;
+  font-size: 13px;
+}
+
+.search-input::placeholder {
+  color: rgba(224, 232, 255, 0.5);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #a0b0ff;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.orbit-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.orbit-toggle input {
+  cursor: pointer;
+}
+
+.btn {
+  padding: 6px 12px;
+  border: 1px solid rgba(160, 176, 255, 0.3);
+  border-radius: 6px;
+  background: rgba(40, 50, 80, 0.6);
+  color: #e0e8ff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: rgba(60, 70, 100, 0.8);
+  border-color: rgba(160, 176, 255, 0.5);
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+  pointer-events: auto;
+}
+
+.command-palette {
+  background: #16182e;
+  border: 1px solid rgba(160, 176, 255, 0.2);
+  border-radius: 10px;
+  padding: 12px;
+  min-width: 260px;
+}
+
+.cp-section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cp-section button {
+  padding: 10px 12px;
+  text-align: left;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #e0e8ff;
+  cursor: pointer;
+}
+
+.cp-section button:hover {
+  background: rgba(160, 176, 255, 0.15);
+}
+
+.cp-close {
+  margin-top: 8px;
+  padding: 8px;
+  font-size: 12px;
+  color: rgba(224, 232, 255, 0.6);
+}
+
+.rename-dialog,
+.confirm-dialog {
+  background: #16182e;
+  border: 1px solid rgba(160, 176, 255, 0.2);
+  border-radius: 10px;
+  padding: 16px;
+  min-width: 280px;
+}
+
+.rename-dialog label,
+.confirm-dialog p {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.rename-dialog input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(160, 176, 255, 0.3);
+  border-radius: 6px;
+  background: rgba(20, 22, 40, 0.9);
+  color: #e0e8ff;
+  font-size: 14px;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.dialog-actions button {
+  padding: 6px 14px;
+  border: 1px solid rgba(160, 176, 255, 0.3);
+  border-radius: 6px;
+  background: rgba(40, 50, 80, 0.6);
+  color: #e0e8ff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.dialog-actions button.danger {
+  background: rgba(180, 80, 80, 0.4);
+  border-color: rgba(220, 100, 100, 0.5);
+}
+
+.dialog-actions button:hover {
+  background: rgba(60, 70, 100, 0.8);
+}
+
+.dialog-actions button.danger:hover {
+  background: rgba(200, 90, 90, 0.5);
+}

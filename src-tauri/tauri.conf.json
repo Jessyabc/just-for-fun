@@ -1,0 +1,36 @@
+{
+  "productName": "Idea Galaxy",
+  "version": "1.0.0",
+  "identifier": "com.ideagalaxy.app",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Idea Galaxy",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 600,
+        "minHeight": 400
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [],
+    "resources": [],
+    "externalBin": [],
+    "copyright": "",
+    "category": "Productivity",
+    "shortDescription": "Nebula Brainstorm Playground",
+    "longDescription": "A smooth, GPU-rendered idea graph where thoughts become a living constellation."
+  },
+  "plugins": {}
+}

@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Tauri
+src-tauri/target/
+
+# IDE / OS
+.DS_Store
+*.tsbuildinfo
+*.log
+
+# Optional: keep Cargo.lock for reproducible builds (included by default)

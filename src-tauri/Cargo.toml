@@ -1,0 +1,23 @@
+[package]
+name = "idea-galaxy"
+version = "1.0.0"
+description = "Idea Galaxy - Nebula Brainstorm Playground"
+authors = ["Jess"]
+edition = "2021"
+rust-version = "1.70"
+
+[lib]
+name = "idea_galaxy_lib"
+crate-type = ["lib", "cdylib", "staticlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
